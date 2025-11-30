@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liste de courses</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <h1>Liste de courses</h1>
+    entrer votre objet <input type="text" id="text" >
+    <button id="ajouter">Ajouter l'objet</button>
+    <ul id="liste"></ul>
+
+    <script>
+        const objet = document.getElementById("text");
+        const add = document.getElementById("ajouter");
+        const ls = document.getElementById("liste");
+        add.onclick = function(){
+            const val = objet.value.trim();
+            if(val === "") return;
+            const li = document.createElement("li");
+            li.textContent = val;
+
+            const supp = document.createElement("button");
+            supp.textContent = "Supprimer";
+
+            supp.onclick = function(){
+                ls.removeChild(li);
+            };
+            li.appendChild(supp);//ajout du bouton dans l'élément li
+            ls.appendChild(li);//ajout de l'élément li dans la liste
+            objet.value = "";//vider le champ de saisie
+
+        }
+    </script>
+</body>
+</html>

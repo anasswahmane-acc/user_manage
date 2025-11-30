@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercice 1 JS</title>
+    <style>
+        table, th, td  {
+            border: solid black 1px;
+        }
+        button{
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+<h1>
+    exercice 1 JS
+</h1>
+<p>le tableau est :</p>
+<table id="tableau">
+    <tr>
+        <td>5</td>
+        <td>12</td>
+        <td>10</td>
+        <td>8</td>
+        <td>20</td>
+        <td>16</td>
+        <td>17</td>
+        <td>3</td>
+        <td>10</td>
+    </tr>
+</table>
+<button id="nuit">nuit</button>
+<button id="jour">jour</button>
+
+
+<script>
+    document.getElementById("nuit").onclick= function() {
+        document.body.style.backgroundColor = "black";
+        document.body.style.color = "white";
+
+        document.getElementById("tableau").style.borderColor = "white";
+        document.getElementById("nuit").style.color = "red";
+    };
+
+    document.getElementById("jour").onclick= function(){
+        document.body.style.backgroundColor = "white";
+        document.body.style.color = "black";
+
+        document.getElementById("tableau").style.borderColor = "black";
+        document.getElementById("nuit").style.color = "black";
+    };
+</script>
+
+</body>
+</html>
